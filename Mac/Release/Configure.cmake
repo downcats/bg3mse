@@ -17,7 +17,7 @@ endif()
 # bg3mse's own version, raised by hand for a release. It is the dylibs'
 # LC_ID_DYLIB current version, so it is three numbers, the first at most
 # 65535 and the others at most 255.
-set(BG3MSE_VERSION "1.0.0")
+set(BG3MSE_VERSION "1.0.1")
 if(NOT BG3MSE_VERSION MATCHES "^([0-9]+)\\.([0-9]+)\\.([0-9]+)$"
         OR CMAKE_MATCH_1 GREATER 65535 OR CMAKE_MATCH_2 GREATER 255 OR CMAKE_MATCH_3 GREATER 255)
     message(FATAL_ERROR "BG3MSE_VERSION '${BG3MSE_VERSION}' is not a Mach-O version (a.b.c, a <= 65535, b and c <= 255)")
